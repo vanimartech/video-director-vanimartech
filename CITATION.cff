@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "video-director-vanimartech: generate finished videos from plain sentences"
+message: "If this project helps your work, please cite it like this."
+type: software
+authors:
+  - name: vanimartech
+repository-code: "https://github.com/vanimartech/video-director-vanimartech"
+license: MIT
+version: 1.0.0
+date-released: 2027-01-02
+keywords: [video generation, motion graphics, agent skill, storyboard, ffmpeg]
