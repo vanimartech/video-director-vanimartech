@@ -1,0 +1,18 @@
+{
+ "decisions": {"viewer": "有文案、不會剪片的人", "place": "Threads 和 GitHub", "after": "打開 GitHub 專案", "message": "打幾句話，就拿到一支剪好的影片", "shape": "wide", "length": "30", "rights": "沒有外來素材，畫面和音樂都由程式產生", "words": "每項功能都以測試確認"},
+ "size": "wide",
+ "bpm": 120,
+ "seconds": 30,
+ "mood": "bright",
+ "scenes": [
+  {"beats": 6, "look": "rain-night", "shot": "wide", "move": "push", "text": "文案寫好了\n影片還*沒開始剪*"},
+  {"beats": 8, "look": "window-light", "shot": "medium", "move": "pull", "text": "找素材、配樂\n上字幕、*輸出*", "sub": "弄掉一個晚上"},
+  {"beats": 6, "look": "paper-pop", "shot": "wide", "move": "still", "text": "打幾句話\n影片就剪好", "accent": "#1A1A1A"},
+  {"beats": 6, "look": "blueprint", "shot": "wide", "move": "push", "text": "先排*分鏡*\n再開始畫", "sub": "每一刀都剪在拍子上"},
+  {"beats": 6, "look": "fog-city", "shot": "close", "move": "left", "text": "六種畫風\n*程式直接畫*", "sub": "沒用圖庫素材"},
+  {"beats": 6, "look": "rain-night", "shot": "close", "move": "right", "text": "配樂也是\n*當場做的*", "sub": "沒有授權費"},
+  {"beats": 6, "look": "paper-pop", "shot": "medium", "move": "still", "text": "有自己的片\n放進來換", "sub": "也能接生成工具", "colour": "#14B8A0"},
+  {"beats": 8, "look": "blueprint", "shot": "medium", "move": "pull", "text": "做完自己*驗收*", "sub": "片長、音量、黑畫面、剪點\n沒過會說哪裡沒過"},
+  {"beats": 8, "look": "big-type", "shot": "wide", "move": "still", "word": "導演", "text": "video-director-\nvanimartech", "sub": "這支片就是用它做的\ngithub.com/vanimartech/video-director-vanimartech"}
+ ]
+}
