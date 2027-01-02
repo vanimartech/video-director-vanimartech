@@ -59,6 +59,10 @@ python scripts/director.py make film.json --out film.mp4 --generator 'mytool --t
 
 片段資料夾裡放 `01.mp4`、`02.mp4`，號碼對應場景。第二行是示範，把 `mytool` 換成你平常用的指令
 
+## 長旁白配短影片
+
+`python scripts/voicefit.py examples/scenes.csv --srt captions.srt --filter cut.txt` 估算每句旁白要講多久，英文、中文、日文、韓文都行，算出畫面要在哪裡停、停多久，產生對齊新剪輯的字幕，再寫出一行 ffmpeg 指令直接剪好
+
 ## 每個素材從哪裡來都記清楚
 
 `credits.py` 用一個 CSV 檔記錄每張圖、每套字型、每段影片與音效。授權不明、商用作品用了非商用授權、修改了禁止改作的素材，它都會擋下來，也會找出沒有登記的檔案，再產生一份 `CREDITS.md`，保留每位創作者的名字、授權和修改內容

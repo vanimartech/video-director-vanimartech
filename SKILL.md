@@ -33,6 +33,7 @@ python scripts/director.py make   film.json --out film.mp4 --preview
 python scripts/director.py make   film.json --out film.mp4
 python scripts/director.py proof  film.mp4 film.json
 python scripts/credits.py  check  ledger.csv
+python scripts/voicefit.py scenes.csv --srt captions.srt --filter cut.txt
 python scripts/credits.py  credits ledger.csv
 ```
 
