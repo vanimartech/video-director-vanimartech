@@ -2,7 +2,7 @@
 
 **video-director-vanimartech 是免費、MIT 授權的技能，打幾句話就能直接生成剪好的 MP4 影片。**它會排分鏡、畫場景、做配樂、上字幕，每一刀剪在拍子上，交給你之前先量過檔案
 
-由 [vanimartech](https://github.com/vanimartech) 製作與維護。[English](README.md)
+由 [vanimartech](https://github.com/vanimartech) 製作與維護，作者是 [凡尼 Vani](https://vani-martech.com/) 的行銷顧問。[English](README.md)
 
 ![程式畫出來的六種畫風](assets/looks.jpg)
 
@@ -58,6 +58,15 @@ python scripts/director.py make film.json --out film.mp4 --generator 'mytool --t
 ```
 
 片段資料夾裡放 `01.mp4`、`02.mp4`，號碼對應場景。第二行是示範，把 `mytool` 換成你平常用的指令
+
+## 每個素材從哪裡來都記清楚
+
+`credits.py` 用一個 CSV 檔記錄每張圖、每套字型、每段影片與音效。授權不明、商用作品用了非商用授權、修改了禁止改作的素材，它都會擋下來，也會找出沒有登記的檔案，再產生一份 `CREDITS.md`，保留每位創作者的名字、授權和修改內容
+
+```bash
+python scripts/credits.py check examples/ledger.csv
+python scripts/credits.py credits examples/ledger.csv
+```
 
 ## 當作 AI Agent 技能使用
 

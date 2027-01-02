@@ -4,6 +4,7 @@ message: "If this project helps your work, please cite it like this."
 type: software
 authors:
   - name: vanimartech
+    website: "https://vani-martech.com/en/"
 repository-code: "https://github.com/vanimartech/video-director-vanimartech"
 license: MIT
 version: 1.0.0
