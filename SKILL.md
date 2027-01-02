@@ -1,6 +1,6 @@
 ---
 name: video-director-vanimartech
-description: Generates finished MP4 videos from plain sentences. Plans the scenes, draws them in code in six looks, makes the music, sets the titles, cuts on the beat and measures the result before handing it over. Can also use the user's own clips or call the user's own video generator for each scene. Use when someone asks to make, generate or render a video, intro film, explainer, promo, title sequence, Reels, TikTok, Shorts or Threads video, 做影片, 生成影片, 介紹影片, 宣傳片, 短影音, 分鏡.
+description: Generates finished MP4 videos from plain sentences. Plans the scenes, draws them in code in six looks, makes the music, sets the titles, cuts on the beat and measures the result before handing it over. Can also use the user's own clips or call the user's own video generator for each scene, and keeps a license ledger that blocks assets the film may not use and writes the credits. Use when someone asks to make, generate or render a video, intro film, explainer, promo, title sequence, Reels, TikTok, Shorts or Threads video, 做影片, 生成影片, 介紹影片, 宣傳片, 短影音, 分鏡.
 license: MIT
 compatibility: Python 3.9 or later, Pillow, numpy, ffmpeg and ffprobe.
 metadata:
@@ -32,9 +32,14 @@ python scripts/director.py plan   film.json
 python scripts/director.py make   film.json --out film.mp4 --preview
 python scripts/director.py make   film.json --out film.mp4
 python scripts/director.py proof  film.mp4 film.json
+python scripts/credits.py  check  ledger.csv
+python scripts/voicefit.py scenes.csv --srt captions.srt --filter cut.txt
+python scripts/credits.py  credits ledger.csv
 ```
 
 Fields and limits are in `references/plan-file.md`. Choosing looks, shot sizes and words is in `references/directing.md`. A complete plan is `examples/intro.json`.
+
+Before a film with outside assets is delivered, run `credits.py check` on the asset ledger and ship the `CREDITS.md` it writes.
 
 ## How to work
 

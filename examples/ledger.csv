@@ -1,0 +1,4 @@
+file,title,creator,source_url,license,license_url,retrieved,source_version,modified,changes,sha256
+hero-shelf.png,Warehouse shelf,Example Studio,https://example.com/shelf,CC-BY-4.0,https://creativecommons.org/licenses/by/4.0/,2026-12-01,release 3,yes,cropped and color corrected,
+texture-paper.jpg,Paper texture,Example Archive,https://example.com/paper,CC0-1.0,https://creativecommons.org/publicdomain/zero/1.0/,2026-12-01,not supplied,no,,
+diagram-funnel.svg,Funnel diagram,In house,https://example.com/internal,OWN-WORK,,2026-12-02,,no,,

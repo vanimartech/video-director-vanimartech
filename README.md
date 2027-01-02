@@ -2,7 +2,7 @@
 
 **video-director-vanimartech is a free, MIT-licensed skill that generates finished MP4 videos from plain sentences.** It plans the scenes, draws them, makes the music, sets the titles, cuts on the beat and measures the file before handing it over.
 
-Created and maintained by [vanimartech](https://github.com/vanimartech). [繁體中文](README.zh-TW.md)
+Created and maintained by [vanimartech](https://github.com/vanimartech), the marketing consultant behind [Vani](https://vani-martech.com/en/). [繁體中文](README.zh-TW.md)
 
 ![Six looks drawn by the program](assets/looks.jpg)
 
@@ -58,6 +58,19 @@ python scripts/director.py make film.json --out film.mp4 --generator 'mytool --t
 ```
 
 Put `01.mp4`, `02.mp4` and so on in the clips folder. The second command is an example, so replace `mytool` with the command you normally run.
+
+## Fit a long voiceover to a short clip
+
+`python scripts/voicefit.py examples/scenes.csv --srt captions.srt --filter cut.txt` estimates how long each line takes to say, in English, Chinese, Japanese or Korean, works out where to hold the picture and for how long, writes captions timed to the new cut, and writes one ffmpeg filter that makes it.
+
+## Know where every asset came from
+
+`credits.py` keeps one row per image, font, clip or sound in a CSV file. It blocks assets with an unknown license, a noncommercial license in commercial work and a no-derivatives license on an edited file, finds files nobody recorded, and writes a `CREDITS.md` that keeps each creator's name, license and changes.
+
+```bash
+python scripts/credits.py check examples/ledger.csv
+python scripts/credits.py credits examples/ledger.csv
+```
 
 ## Use it as an agent skill
 

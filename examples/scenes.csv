@@ -1,0 +1,5 @@
+scene,start,end,line,voice_seconds,hold_at
+Front door,0,4,"Welcome to the workshop. Everything here is made by hand.",4.2,3
+Clay room,4,7,"This is where each cup begins. We shape about forty a day, and no two are the same.",,
+窯爐,7,10,"窯爐要燒上一整天。開窯的那一刻，才知道顏色對不對。",,
+Goodbye,10,14,,,
